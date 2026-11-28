@@ -985,12 +985,15 @@
       "enabled": true,
       "note": "2026-07-25追加(実測$0/$12/$15/$35/$36/$84)。runway.com/pricing へリダイレクト。USD表示",
       "fetch": {
-        "status": "ok",
-        "ms": 4009,
+        "status": "ok-suspect",
+        "ms": 3902,
         "moneyLines": 10,
-        "checkedAt": "2026-10-31",
+        "checkedAt": "2026-11-29",
         "fails": 0,
-        "lastOkAt": "2026-10-31"
+        "lastOkAt": "2026-11-29",
+        "suspects": [
+          "期待するドル額（$15）がページに無い（$79, $12, $8.4, $184, $28, $19.6）"
+        ]
       }
     },
     {
