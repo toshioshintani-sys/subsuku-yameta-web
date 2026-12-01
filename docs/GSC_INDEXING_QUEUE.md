@@ -24,50 +24,89 @@ PC の Claude のスケジュールタスク「subsuku-gsc-indexing」が毎日�
 | 依頼済 2026-11-19 | https://sabusuku-yameta.com/service/icloud-plus/ |
 | 済（すでに登録） | https://sabusuku-yameta.com/service/playstation-plus/ |
 | 済（すでに登録） | https://sabusuku-yameta.com/service/amazon-music-unlimited/ |
-| 未 | https://sabusuku-yameta.com/service/dmm-premium/ |
-| 未 | https://sabusuku-yameta.com/service/yahoo-premium/ |
-| 未 | https://sabusuku-yameta.com/service/fod/ |
-| 未 | https://sabusuku-yameta.com/service/wowow-on-demand/ |
-| 未 | https://sabusuku-yameta.com/service/line-music/ |
-| 未 | https://sabusuku-yameta.com/service/canva-pro/ |
-| 未 | https://sabusuku-yameta.com/discover/flower/ |
-| 未 | https://sabusuku-yameta.com/discover/water-server/ |
-| 未 | https://sabusuku-yameta.com/discover/kids-toy/ |
-| 未 | https://sabusuku-yameta.com/games/loss-aversion/ |
-| 未 | https://sabusuku-yameta.com/games/sunk-cost/ |
-| 未 | https://sabusuku-yameta.com/blog/best-payment-method-for-subscription/ |
-| 未 | https://sabusuku-yameta.com/blog/water-server-cancel-to-filter/ |
-| 未 | https://sabusuku-yameta.com/blog/electric-toothbrush-spot-buy-to-subscription/ |
-| 未 | https://sabusuku-yameta.com/blog/summer-break-subscription-review/ |
-| 未 | https://sabusuku-yameta.com/blog/mystery-charge-subscription-lookup/ |
-| 未 | https://sabusuku-yameta.com/blog/payday-balance-status-quo-bias/ |
-| 未 | https://sabusuku-yameta.com/blog/month-end-deadline-effect-subscription/ |
-| 未 | https://sabusuku-yameta.com/blog/contact-lens-spot-buy-to-subscription/ |
-| 未 | https://sabusuku-yameta.com/blog/when-to-cancel/ |
-| 未 | https://sabusuku-yameta.com/blog/app-vs-browser-billing/ |
-| 未 | https://sabusuku-yameta.com/blog/free-trial-commitment-reciprocity/ |
-| 未 | https://sabusuku-yameta.com/blog/expensive-subscription-sunk-cost-survivorship/ |
-| 未 | https://sabusuku-yameta.com/blog/auto-renewal-pitfalls/ |
-| 未 | https://sabusuku-yameta.com/blog/late-night-impulse-subscribe/ |
-| 未 | https://sabusuku-yameta.com/blog/family-budget-review-order/ |
-| 未 | https://sabusuku-yameta.com/blog/how-to-survive-retention-screen/ |
-| 未 | https://sabusuku-yameta.com/blog/monthly-vs-yearly-plan/ |
-| 未 | https://sabusuku-yameta.com/blog/why-cant-cancel/ |
-| 未 | https://sabusuku-yameta.com/blog/gym-cancel-to-home-training/ |
-| 未 | https://sabusuku-yameta.com/blog/credit-statement-ostrich-double-charge/ |
-| 未 | https://sabusuku-yameta.com/blog/coffee-subscription-cancel-to-auto-maker/ |
-| 未 | https://sabusuku-yameta.com/blog/graduated-spotify-tried-coffee-subscription/ |
-| 未 | https://sabusuku-yameta.com/blog/bonus-season-fixed-cost-yearly-vs-buyout/ |
-| 未 | https://sabusuku-yameta.com/blog/microsoft365-vs-perpetual-office/ |
-| 未 | https://sabusuku-yameta.com/blog/graduated-netflix-tried-flower-subscription/ |
-| 未 | https://sabusuku-yameta.com/blog/fiber-internet-switch-fixed-cost/ |
+| 済（すでに登録） | https://sabusuku-yameta.com/service/dmm-premium/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/service/yahoo-premium/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/service/fod/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/service/wowow-on-demand/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/service/line-music/ |
+| 済（すでに登録） | https://sabusuku-yameta.com/service/canva-pro/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/discover/flower/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/discover/water-server/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/discover/kids-toy/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/games/loss-aversion/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/games/sunk-cost/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/blog/best-payment-method-for-subscription/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/blog/water-server-cancel-to-filter/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/blog/electric-toothbrush-spot-buy-to-subscription/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/blog/summer-break-subscription-review/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/blog/mystery-charge-subscription-lookup/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/blog/payday-balance-status-quo-bias/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/blog/month-end-deadline-effect-subscription/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/blog/contact-lens-spot-buy-to-subscription/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/blog/when-to-cancel/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/blog/app-vs-browser-billing/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/blog/free-trial-commitment-reciprocity/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/blog/expensive-subscription-sunk-cost-survivorship/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/blog/auto-renewal-pitfalls/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/blog/late-night-impulse-subscribe/ |
+| 済（すでに登録） | https://sabusuku-yameta.com/blog/family-budget-review-order/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/blog/how-to-survive-retention-screen/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/blog/monthly-vs-yearly-plan/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/blog/why-cant-cancel/ |
+| 済（すでに登録） | https://sabusuku-yameta.com/blog/gym-cancel-to-home-training/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/blog/credit-statement-ostrich-double-charge/ |
+| 済（すでに登録） | https://sabusuku-yameta.com/blog/coffee-subscription-cancel-to-auto-maker/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/blog/graduated-spotify-tried-coffee-subscription/ |
+| 済（すでに登録） | https://sabusuku-yameta.com/blog/bonus-season-fixed-cost-yearly-vs-buyout/ |
+| 済（すでに登録） | https://sabusuku-yameta.com/blog/microsoft365-vs-perpetual-office/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/blog/graduated-netflix-tried-flower-subscription/ |
+| 依頼済 2026-12-01 | https://sabusuku-yameta.com/blog/fiber-internet-switch-fixed-cost/ |
 
 （`/` の無い表記・feed.xml は正式なページへまとめられているので対象外）
 
-## 別件：Nintendo Switch Online のページ（未調査）
+2026-12-01 の実行：37行を検査し、30件を依頼、7件はすでに登録。30件目まで「問題が発生しました」は出なかった。
+
+## 別件：Nintendo Switch Online のページ（2026-12-01 調査済み）
 Search Console が「表示回数が89%減った」と指摘（2026-11-16 時点）。検索パフォーマンスで、このページの表示回数・掲載順位・検索語の推移を見て、原因を下に書く。
 
-- 調査結果：（未）
+- 調査結果：下のとおり（検索タイプ＝ウェブ、ページを `/service/nintendo-switch-online/` で絞り込み）。
+
+**3か月（2026-08-30〜11-29）**：表示 約2,460回・クリック11回・平均掲載順位 10.2。8/30〜9/13 は表示0。
+
+| 期間 | 日数 | 表示回数 | 1日平均 | クリック | 日ごとの掲載順位 |
+|---|---|---|---|---|---|
+| 9/14〜10/27 | 44 | 248 | 5.6 | 1 | 期間平均 12.7 |
+| 10/28 | 1 | 63 | 63 | 0 | 9.7 |
+| 10/29〜11/04 | 7 | 1,304 | 186 | 4 | 9.5〜9.9 |
+| 11/05〜11/11 | 7 | 314 | 45 | 4 | 9.4〜11.9 |
+| 11/12〜11/18 | 7 | 45 | 6.4 | 1 | 8.8〜18.0 |
+| 11/19〜11/25 | 7 | 204 | 29 | 0 | 9.5〜11.0 |
+| 11/26〜11/29 | 4 | 284 | 71 | 1 | 10.0〜10.9 |
+
+- 11/02〜08 の750回 → 11/09〜15 の87回で約88%減。指摘の89%に近い（Search Console がどの期間を比べたかは確認していない）。
+- 指摘の「減った」は、10/28〜11/04 の急増のあとの減少にあたる。11/19 から再び増え、11/26〜29 の1日平均71回は急増前（5.6回）より多い。
+
+**検索語の変化**（急増期 10/29〜11/08 → 直近 11/19〜11/29、同じ11日間）：表示 1,546→488、クリック 8→1、平均掲載順位 9.7→10.2。表に出た90語はどれも「解約・退会・やめ方」を含む。
+
+| 検索語 | 表示回数 | 掲載順位 |
+|---|---|---|
+| ニンテンドーオンライン 解約 | 142→2 | 10.3→5.5 |
+| 任天堂オンライン 解約 | 75→28 | 10.1→10.1 |
+| 任天堂 オンライン 解約 | 58→13 | 10.5→10.1 |
+| ニンテンドーオンライン 解約方法 | 49→14 | 9.6→10.8 |
+| ニンテンドー オンライン 解約 | 48→6 | 10.4→10.5 |
+| ニンテンドー オンライン 解約 スマホ | 31→26 | 10.4→11.4 |
+| ニンテンドースイッチオンライン 解約 | 30→13 | 9.9→10.0 |
+| ニンテンドーオンライン 退会 | 24→0 | 9.5→表示なし |
+| ニンテンドーオンライン解約方法 | 21→5 | 9.8→11.0 |
+| ニンテンドー スイッチオンライン 解約 | 20→8 | 10.1→10.6 |
+| 任天堂オンライン 解約方法（増えた語） | 10→15 | 9.7→9.3 |
+
+急増前（9/14〜10/27）の上位は「ニンテンドー 解約 オンライン」18回、「ニンテンドー オンライン 解約」9回（順位35.6）、「nintendo サブスク 解約」「任天堂 サブスク 解約」各6回（全36語）。
+
+**原因**
+- 事実：急増期と直近で、全体の平均掲載順位の差は0.5。表示回数は約3分の1。上の主な語の多くは順位が約1位以内の変化で、表示だけが減った。
+- 推測：全体的な順位の下落ではなく、解約を調べる人が一時的に増えて戻ったことが主な理由とみられる。ただし「ニンテンドーオンライン 解約」（142→2）や「退会」（24→0）のように、その語で表示されなくなった可能性は、この数値だけでは否定できない。急増のきっかけ（任天堂側の出来事など）は調べていない。
 
 ## すべて終わったら
 「未」が無くなり、別件の調査も書けたら、スケジュールタスク「subsuku-gsc-indexing」を止める。
