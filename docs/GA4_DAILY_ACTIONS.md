@@ -1,3 +1,7 @@
+> **2026-12-01 方針変更（俊雄さん決定）：GA4 の鍵はクラウドへ渡さない。** 毎朝の数値は PC が 6:35 に `#6-subsuku-daily` へ送り続ける。
+> クラウドの当番は GA4 を取らず、`GA4_CREDENTIALS_JSON` を求めない。必要な数字は Slack の PC の通知を読む。Slack に無い数字（アフィリエイトのクリック等）が要る時は、欲しい項目と期間を報告に書き、PC で集計してもらう。
+> 以下は旧設計の記録（実行しない）。
+
 # GA4 の毎朝の数値通知をクラウドへ移す（2026-10-17 設計・2026-10-24 クラウドの当番に変更）
 
 PC のタスク `WorldOracle_subsuku_yameta_daily_report`（毎朝 6:35・world-oracle-staging の `send_subsuku_daily.py`）を、
