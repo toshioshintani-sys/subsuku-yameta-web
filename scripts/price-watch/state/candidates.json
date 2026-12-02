@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:51:47.954Z",
+  "generatedAt": "2026-12-02T23:00:25.874Z",
   "note": "検知候補。公開前に必ず公式ページで一次確認し、正しければ src/data/services.js の PRICE_HISTORY に人/Claudeが追記する（誤報ゼロ）。このファイルは自動公開されない。",
   "events": [
     {
@@ -7,84 +7,11 @@
       "name": "DeepL Pro",
       "url": "https://www.deepl.com/ja/pro",
       "added": [
-        "$28",
-        "$34",
-        "$69",
-        "$85"
-      ],
-      "removed": [
-        "$24",
-        "$31",
-        "$37",
         "$70",
-        "$81",
-        "$86"
+        "$81"
       ],
-      "detectedAt": "2026-12-01T22:50:53.144Z"
-    },
-    {
-      "id": "cursor",
-      "name": "Cursor",
-      "url": "https://cursor.com/pricing",
-      "added": [
-        "$22",
-        "$23",
-        "$38",
-        "$39",
-        "$52",
-        "$57",
-        "$63",
-        "$82"
-      ],
-      "removed": [
-        "$33",
-        "$34",
-        "$50",
-        "$53",
-        "$61",
-        "$80"
-      ],
-      "detectedAt": "2026-12-01T22:51:26.260Z"
-    },
-    {
-      "id": "google-workspace",
-      "name": "Google Workspace",
-      "url": "https://workspace.google.com/intl/ja/pricing.html",
-      "added": [
-        "￥1,280",
-        "￥2,000",
-        "￥640"
-      ],
-      "removed": [
-        "￥1,250",
-        "￥400"
-      ],
-      "detectedAt": "2026-12-01T22:51:39.296Z"
-    },
-    {
-      "id": "windsurf",
-      "name": "Windsurf（現Devin Desktop）",
-      "url": "https://windsurf.com/pricing",
-      "added": [
-        "$46",
-        "$49",
-        "$53",
-        "$55",
-        "$82",
-        "$84",
-        "$90",
-        "$91",
-        "$92",
-        "$93",
-        "$94",
-        "$95",
-        "$96"
-      ],
-      "removed": [
-        "$66",
-        "$68"
-      ],
-      "detectedAt": "2026-12-01T22:51:43.553Z"
+      "removed": [],
+      "detectedAt": "2026-12-02T22:59:33.349Z"
     }
   ]
 }
