@@ -349,11 +349,11 @@
       "note": "",
       "fetch": {
         "status": "ok-suspect",
-        "ms": 5899,
-        "moneyLines": 18,
-        "checkedAt": "2026-11-17",
+        "ms": 5306,
+        "moneyLines": 9,
+        "checkedAt": "2026-12-04",
         "fails": 0,
-        "lastOkAt": "2026-11-17",
+        "lastOkAt": "2026-12-04",
         "suspects": [
           "ちょうど半額の組がある（2150 と 4300）＝割引価格と通常価格の並記の疑い"
         ]

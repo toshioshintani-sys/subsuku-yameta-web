@@ -1,17 +1,83 @@
 {
-  "generatedAt": "2026-12-02T23:00:25.874Z",
+  "generatedAt": "2026-12-03T22:52:06.907Z",
   "note": "検知候補。公開前に必ず公式ページで一次確認し、正しければ src/data/services.js の PRICE_HISTORY に人/Claudeが追記する（誤報ゼロ）。このファイルは自動公開されない。",
   "events": [
+    {
+      "id": "playstation-plus",
+      "name": "PlayStation Plus",
+      "url": "https://www.playstation.com/ja-jp/ps-plus/",
+      "added": [],
+      "removed": [
+        "¥5,440",
+        "¥8,775",
+        "¥9,313"
+      ],
+      "detectedAt": "2026-12-03T22:49:24.080Z"
+    },
+    {
+      "id": "1password",
+      "name": "1Password",
+      "url": "https://1password.com/pricing/password-manager",
+      "added": [
+        "$10.44",
+        "$10.99",
+        "$12.99",
+        "$2.49",
+        "$24.95",
+        "$29.95",
+        "$3.49",
+        "$34.95",
+        "$7.91",
+        "$8.54",
+        "$9.67"
+      ],
+      "removed": [],
+      "detectedAt": "2026-12-03T22:50:57.926Z"
+    },
     {
       "id": "deepl-pro",
       "name": "DeepL Pro",
       "url": "https://www.deepl.com/ja/pro",
       "added": [
-        "$70",
-        "$81"
+        "$24",
+        "$31",
+        "$37",
+        "$71",
+        "$73",
+        "$75",
+        "$77",
+        "$79",
+        "$82",
+        "$84",
+        "$86",
+        "$89"
       ],
-      "removed": [],
-      "detectedAt": "2026-12-02T22:59:33.349Z"
+      "removed": [
+        "$28",
+        "$34",
+        "$70",
+        "$72",
+        "$74",
+        "$76",
+        "$78",
+        "$81",
+        "$83",
+        "$85",
+        "$88"
+      ],
+      "detectedAt": "2026-12-03T22:51:13.857Z"
+    },
+    {
+      "id": "runway",
+      "name": "Runway",
+      "url": "https://runwayml.com/pricing",
+      "added": [
+        "$72"
+      ],
+      "removed": [
+        "$71"
+      ],
+      "detectedAt": "2026-12-03T22:52:01.227Z"
     }
   ]
 }
