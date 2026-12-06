@@ -5,7 +5,7 @@ import { detectAsp, trackAffiliateClick, sanitizeReviewHtml } from '../data/affi
 import Seo from '../components/Seo';
 import ShareButtons from '../components/ShareButtons';
 import ServiceIcon from '../components/ServiceIcon';
-import { getServicesForPost } from '../data/serviceGuides';
+import { getServicesForPost, getThemePosts, getGamesForPost } from '../data/serviceGuides';
 import { SITE_URL } from '../config';
 import styles from './BlogPostPage.module.css';
 
@@ -96,6 +96,7 @@ export default function BlogPostPage() {
 
   // この記事に関係するサービスの解約手順（記事⇔サービスの内部リンク・2026-07-25）
   const relatedServices = getServicesForPost(post, 4);
+  const relatedGames = post ? getGamesForPost(post.slug) : [];
 
   // 関連記事は同タグ最大3件（手動useMemo撤去・メモ化はReact Compilerに任せる＝7/17 lint一掃と同方針）
   const related = (() => {
@@ -104,12 +105,14 @@ export default function BlogPostPage() {
     // 自分の次の記事から循環して選ぶ（2026-11-28 改善案2）
     const at = POSTS.findIndex((p) => p.slug === post.slug);
     const n = POSTS.length;
-    return POSTS
-      .filter((p) => p.slug !== post.slug && p.tags?.some((t) => post.tags?.includes(t)))
+    // 同じ心理のクセを扱う記事（serviceGuides.js の THEME_POSTS）を先頭に、足りない分をタグの重なりで補う
+    const themed = getThemePosts(post.slug);
+    const byTag = POSTS
+      .filter((p) => p.slug !== post.slug && !themed.includes(p) && p.tags?.some((t) => post.tags?.includes(t)))
       .map((p) => ({ p, overlap: p.tags.filter((t) => post.tags.includes(t)).length, dist: (POSTS.indexOf(p) - at + n) % n }))
       .sort((a, b) => b.overlap - a.overlap || a.dist - b.dist)
-      .slice(0, 3)
       .map((x) => x.p);
+    return [...themed, ...byTag].slice(0, 3);
   })();
 
   const jsonLd = useMemo(() => {
@@ -264,6 +267,22 @@ export default function BlogPostPage() {
                 <li key={r.slug}>
                   <Link to={`/blog/${r.slug}/`} className={styles.relatedCard}>
                     <span className={styles.relatedCardTitle}>{r.title}</span>
+                    <span className={styles.relatedArrow}>→</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        {relatedGames.length > 0 && (
+          <section className={styles.related}>
+            <h2 className={styles.relatedTitle}>同じ判断グセを、ゲームで試す</h2>
+            <ul className={styles.relatedList}>
+              {relatedGames.map((g) => (
+                <li key={g.id}>
+                  <Link to={`/games/${g.id}/`} className={styles.relatedCard}>
+                    <span className={styles.relatedCardTitle}>{g.headline}（行動経済学でいう「{g.term}」）</span>
                     <span className={styles.relatedArrow}>→</span>
                   </Link>
                 </li>

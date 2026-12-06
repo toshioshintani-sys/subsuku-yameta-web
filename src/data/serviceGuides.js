@@ -1,5 +1,6 @@
 import { POST_BY_SLUG } from './posts';
 import { SERVICES } from './services';
+import { BIAS_GAME_BY_ID } from './biasGames';
 
 // サービスページ ⇔ 記事の相互内部リンク（2026-07-25）
 //
@@ -22,6 +23,10 @@ const BY_SERVICE = {
   spotify: ['graduated-spotify-tried-coffee-subscription'],
   dazn: ['world-cup-2026-where-to-watch-free'],
   'abema-premium': ['world-cup-2026-where-to-watch-free'],
+  // 検索の上位3ページ：ページの内容に直結する記事を先頭に固定（2026-12-06 内部リンク強化 A）
+  '1password': ['how-to-survive-retention-screen', 'why-cant-cancel', 'app-vs-browser-billing'],
+  evernote: ['sunk-cost-subscription-timing', 'when-to-cancel'],
+  nikkei: ['family-budget-review-order'],
   'chatgpt-plus': ['chatgpt-claude-gemini-compare-cancel'],
   'claude-pro': ['chatgpt-claude-gemini-compare-cancel'],
   'gemini-advanced': ['chatgpt-claude-gemini-compare-cancel'],
@@ -141,7 +146,7 @@ export function getServicesForPost(post, limit = 4) {
   };
   const fromTags = (post.tags || []).flatMap((t) => TAG_SERVICES[t] || []);
 
-  const ids = [...mentioned, ...fromTags];
+  const ids = [...(SERVICES_BY_POST[post.slug] || []), ...mentioned, ...fromTags];
   const seen = new Set();
   const picked = [];
   for (const id of ids) {
@@ -152,4 +157,106 @@ export function getServicesForPost(post, limit = 4) {
     if (picked.length >= limit) break;
   }
   return picked;
+}
+
+// ============================================================
+// 内部リンク強化（2026-12-06・サイト改善案の第2項）
+// ============================================================
+
+// A. サービス → サービス：移行先・同ジャンルとして本文で触れることが多いものを、同カテゴリの循環より先に出す。
+const PINNED_RELATED_SERVICES = {
+  evernote: ['notion'],
+  nikkei: ['dmagazine', 'rakuten-magazine'],
+};
+
+/**
+ * 同カテゴリの他サービスを最大 limit 件返す。固定の関連（PINNED_RELATED_SERVICES）を先頭に、
+ * 残りは自分の次から循環して選ぶ（先頭から選ぶと後ろのサービスへの内部リンクが増えない）。
+ * @param {{id: string, category: string}} service
+ */
+export function getRelatedServices(service, limit = 4) {
+  if (!service) return [];
+  const picked = [];
+  const add = (s) => { if (s && s.id !== service.id && !picked.includes(s)) picked.push(s); };
+  (PINNED_RELATED_SERVICES[service.id] || []).forEach((id) => add(SERVICES.find((s) => s.id === id)));
+  const peers = SERVICES.filter((s) => s.category === service.category);
+  const i = peers.findIndex((s) => s.id === service.id);
+  for (let k = 1; k <= peers.length && picked.length < limit; k++) add(peers[(i + k) % peers.length]);
+  return picked.slice(0, limit);
+}
+
+// C. 記事 → サービス：記事の本文が実際に触れているサービスだけ（本文に名前が出ているものを検査済み）。
+// 本文が特定のサービスに触れていない記事（心理・家計の記事など）には、無理に付けない。
+export const SERVICES_BY_POST = {
+  'chatgpt-claude-gemini-compare-cancel': ['chatgpt-plus', 'claude-pro', 'gemini-advanced'],
+  'summer-break-subscription-review': ['netflix', 'disney-plus', 'u-next'],
+  'bonus-season-fixed-cost-yearly-vs-buyout': ['microsoft-365'],
+  'why-cant-cancel': ['netflix', 'u-next'],
+  'family-budget-review-order': ['netflix', 'spotify'],
+  'how-to-survive-retention-screen': ['u-next', 'audible'],
+  'auto-renewal-pitfalls': ['netflix', 'audible'],
+  'best-payment-method-for-subscription': ['yahoo-premium'],
+  'free-trial-strategy': ['netflix', 'spotify'],
+  'graduated-netflix-tried-flower-subscription': ['netflix'],
+  'when-to-cancel': ['netflix', 'amazon-prime'],
+};
+
+// B. 行動経済学の記事どうしを、テーマ（同じ心理のクセ）でそろえる。タグが同じだけの記事より、こちらを先に出す。
+const THEME_POSTS = {
+  // サンクコスト
+  'sunk-cost-subscription-timing': ['expensive-subscription-sunk-cost-survivorship', 'coupon-deadline-sunk-cost-loss-aversion', 'subscription-cant-press-cancel-commitment-bias'],
+  'expensive-subscription-sunk-cost-survivorship': ['sunk-cost-subscription-timing', 'coupon-deadline-sunk-cost-loss-aversion'],
+  'coupon-deadline-sunk-cost-loss-aversion': ['sunk-cost-subscription-timing', 'expensive-subscription-sunk-cost-survivorship', 'subscription-campaign-scarcity-bias'],
+  // 現状維持・コミットメント
+  'payday-balance-status-quo-bias': ['subscription-cant-press-cancel-commitment-bias', 'household-ledger-hesitation-avoidance', 'auto-renewal-pitfalls'],
+  'subscription-cant-press-cancel-commitment-bias': ['payday-balance-status-quo-bias', 'free-trial-commitment-reciprocity', 'sunk-cost-subscription-timing'],
+  'free-trial-commitment-reciprocity': ['subscription-cant-press-cancel-commitment-bias', 'coupon-deadline-sunk-cost-loss-aversion', 'free-trial-strategy'],
+  // 見たくない（ダチョウ効果）
+  'credit-statement-ostrich-double-charge': ['bank-app-avoidance-ostrich-effect', 'household-ledger-hesitation-avoidance', 'mystery-charge-subscription-lookup'],
+  'bank-app-avoidance-ostrich-effect': ['credit-statement-ostrich-double-charge', 'household-ledger-hesitation-avoidance', 'bonus-statement-silence-mental-accounting'],
+  'household-ledger-hesitation-avoidance': ['bank-app-avoidance-ostrich-effect', 'credit-statement-ostrich-double-charge', 'family-budget-review-order'],
+  // お金の心の分け方・増えた収入
+  'bonus-statement-silence-mental-accounting': ['income-up-savings-flat-parkinson', 'bank-app-avoidance-ostrich-effect', 'bonus-season-fixed-cost-yearly-vs-buyout'],
+  'income-up-savings-flat-parkinson': ['bonus-statement-silence-mental-accounting', 'payday-balance-status-quo-bias', 'family-budget-review-order'],
+  // 期限・希少性
+  'subscription-campaign-scarcity-bias': ['month-end-deadline-effect-subscription', 'coupon-deadline-sunk-cost-loss-aversion', 'late-night-impulse-subscribe'],
+  'month-end-deadline-effect-subscription': ['subscription-campaign-scarcity-bias', 'coupon-deadline-sunk-cost-loss-aversion', 'when-to-cancel'],
+  // 固定費の見直し（家計）
+  'family-budget-review-order': ['fiber-internet-switch-fixed-cost', 'household-ledger-hesitation-avoidance', 'income-up-savings-flat-parkinson'],
+  'bonus-season-fixed-cost-yearly-vs-buyout': ['fiber-internet-switch-fixed-cost', 'bonus-statement-silence-mental-accounting', 'income-up-savings-flat-parkinson'],
+  // 毎月買っていたものを、買い切り・定額に切り替える（卒業と入学）
+  'contact-lens-spot-buy-to-subscription': ['electric-toothbrush-spot-buy-to-subscription', 'razor-blades-cancel-to-electric-shaver', 'gym-cancel-to-home-training'],
+  'electric-toothbrush-spot-buy-to-subscription': ['contact-lens-spot-buy-to-subscription', 'razor-blades-cancel-to-electric-shaver', 'coffee-subscription-cancel-to-auto-maker'],
+  'razor-blades-cancel-to-electric-shaver': ['electric-toothbrush-spot-buy-to-subscription', 'contact-lens-spot-buy-to-subscription', 'coffee-subscription-cancel-to-auto-maker'],
+  // 夜の衝動・疲れ
+  'late-night-impulse-subscribe': ['tired-night-ego-depletion-subscribe', 'subscription-campaign-scarcity-bias', 'free-trial-commitment-reciprocity'],
+  'tired-night-ego-depletion-subscribe': ['late-night-impulse-subscribe', 'subscription-campaign-scarcity-bias', 'auto-renewal-pitfalls'],
+};
+
+/** 記事の末尾の関連記事：テーマでそろえたものを先頭に、足りない分は呼び出し側がタグで補う。 */
+export function getThemePosts(slug) {
+  return (THEME_POSTS[slug] || []).map((s) => POST_BY_SLUG[s]).filter(Boolean);
+}
+
+// B. ゲーム ⇔ 記事（同じ判断グセを扱うもの）。ゲームの解説と記事の本文で、同じ心理のクセを扱っているものだけ。
+const GAME_POSTS = {
+  'sunk-cost': ['sunk-cost-subscription-timing', 'expensive-subscription-sunk-cost-survivorship'],
+  'status-quo': ['payday-balance-status-quo-bias'],
+  'loss-aversion': ['coupon-deadline-sunk-cost-loss-aversion', 'subscription-campaign-scarcity-bias'],
+  'default-effect': ['auto-renewal-pitfalls'],
+  'planning-fallacy': ['summer-break-subscription-review'],
+  'decoy-effect': ['monthly-vs-yearly-plan'],
+};
+
+/** ゲームのページに添える、同じ判断グセの記事。 */
+export function getPostsForGame(gameId) {
+  return (GAME_POSTS[gameId] || []).map((s) => POST_BY_SLUG[s]).filter(Boolean);
+}
+
+/** 記事のページに添える、同じ判断グセのゲーム。 */
+export function getGamesForPost(slug) {
+  return Object.entries(GAME_POSTS)
+    .filter(([, slugs]) => slugs.includes(slug))
+    .map(([gameId]) => BIAS_GAME_BY_ID[gameId])
+    .filter(Boolean);
 }

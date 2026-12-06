@@ -5,6 +5,7 @@ import Seo from '../components/Seo';
 import ShareButtons from '../components/ShareButtons';
 import BiasGame from '../components/BiasGame';
 import { BIAS_GAME_BY_ID, BIAS_GAMES } from '../data/biasGames';
+import { getPostsForGame } from '../data/serviceGuides';
 import { SITE_URL } from '../config';
 import styles from './GamesPage.module.css';
 
@@ -30,6 +31,7 @@ export default function GameDetailPage() {
   if (!game) return <Navigate to="/games/" replace />;
 
   const others = BIAS_GAMES.filter((g) => g.id !== game.id);
+  const relatedPosts = getPostsForGame(game.id);
 
   return (
     <div className={styles.page}>
@@ -57,6 +59,22 @@ export default function GameDetailPage() {
             <p key={i}>{p}</p>
           ))}
         </section>
+
+        {relatedPosts.length > 0 && (
+          <section className={styles.upcoming}>
+            <h2 className={styles.h2}>「{game.term}」を扱った記事</h2>
+            <ul className={styles.upcomingList}>
+              {relatedPosts.map((p) => (
+                <li key={p.slug} className={styles.upcomingItem}>
+                  <Link to={`/blog/${p.slug}/`} className={styles.upcomingLink}>
+                    <span className={styles.upcomingDesc}>{p.title}</span>
+                    <span className={styles.upcomingName}>記事を読む →</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         <section className={styles.upcoming}>
           <h2 className={styles.h2}>ほかの判断グセも遊ぶ</h2>

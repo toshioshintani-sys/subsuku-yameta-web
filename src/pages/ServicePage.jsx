@@ -21,7 +21,7 @@ import {
   REVIEW_MODE,
 } from '../data/affiliates';
 import { POST_BY_SLUG } from '../data/posts';
-import { getGuidesForService } from '../data/serviceGuides';
+import { getGuidesForService, getRelatedServices } from '../data/serviceGuides';
 import {
   Scissors,
   AlertTriangle,
@@ -135,12 +135,7 @@ export default function ServicePage() {
 
   // 同カテゴリのサービスを最大4件。常に先頭から選ぶと後ろのサービスへの内部リンクが増えないので、
   // 自分の次から循環して選ぶ（どのサービスも同カテゴリの4件から均等にリンクされる・2026-11-28）
-  const related = (() => {
-    const peers = SERVICES.filter((s) => s.category === service?.category);
-    const i = peers.findIndex((s) => s.id === id);
-    if (i < 0) return [];
-    return Array.from({ length: Math.min(4, peers.length - 1) }, (_, k) => peers[(i + 1 + k) % peers.length]);
-  })();
+  const related = getRelatedServices(service, 4);
 
   // 解約前に読む記事（内部リンク・選出ロジックは serviceGuides.js）
   const guides = getGuidesForService(service, 4, { rotate: true });
