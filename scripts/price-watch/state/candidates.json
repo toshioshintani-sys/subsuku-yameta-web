@@ -1,12 +1,42 @@
 {
-  "generatedAt": "2026-12-06T22:52:19.533Z",
+  "generatedAt": "2026-12-07T22:52:05.818Z",
   "note": "検知候補。公開前に必ず公式ページで一次確認し、正しければ src/data/services.js の PRICE_HISTORY に人/Claudeが追記する（誤報ゼロ）。このファイルは自動公開されない。",
   "events": [
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "url": "https://cursor.com/pricing",
+      "added": [
+        "$24",
+        "$25",
+        "$32",
+        "$80"
+      ],
+      "removed": [
+        "$10",
+        "$35",
+        "$36",
+        "$46",
+        "$58"
+      ],
+      "detectedAt": "2026-12-07T22:51:43.813Z"
+    },
     {
       "id": "runway",
       "name": "Runway",
       "url": "https://runwayml.com/pricing",
       "added": [
+        "$38",
+        "$40",
+        "$42",
+        "$43",
+        "$44",
+        "$46",
+        "$51",
+        "$53",
+        "$71"
+      ],
+      "removed": [
         "$49",
         "$54",
         "$60",
@@ -20,18 +50,22 @@
         "$68",
         "$72"
       ],
-      "removed": [
-        "$38",
-        "$40",
-        "$42",
-        "$43",
-        "$44",
-        "$46",
-        "$51",
-        "$53",
-        "$71"
+      "detectedAt": "2026-12-07T22:52:00.072Z"
+    },
+    {
+      "id": "windsurf",
+      "name": "Windsurf（現Devin Desktop）",
+      "url": "https://windsurf.com/pricing",
+      "added": [
+        "$29",
+        "$60",
+        "$62"
       ],
-      "detectedAt": "2026-12-06T22:52:13.374Z"
+      "removed": [
+        "$50",
+        "$59"
+      ],
+      "detectedAt": "2026-12-07T22:52:01.952Z"
     }
   ]
 }
