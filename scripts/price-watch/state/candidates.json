@@ -1,44 +1,53 @@
 {
-  "generatedAt": "2026-12-07T22:52:05.818Z",
+  "generatedAt": "2026-12-08T22:52:25.217Z",
   "note": "検知候補。公開前に必ず公式ページで一次確認し、正しければ src/data/services.js の PRICE_HISTORY に人/Claudeが追記する（誤報ゼロ）。このファイルは自動公開されない。",
   "events": [
     {
-      "id": "cursor",
-      "name": "Cursor",
-      "url": "https://cursor.com/pricing",
+      "id": "apple-music",
+      "name": "Apple Music",
+      "url": "https://www.apple.com/jp/apple-music/",
+      "added": [],
+      "removed": [
+        "2,500円"
+      ],
+      "detectedAt": "2026-12-08T22:48:33.095Z"
+    },
+    {
+      "id": "deepl-pro",
+      "name": "DeepL Pro",
+      "url": "https://www.deepl.com/ja/pro",
       "added": [
-        "$24",
-        "$25",
-        "$32",
-        "$80"
+        "$26",
+        "$33",
+        "$39",
+        "$72",
+        "$75",
+        "$77",
+        "$79",
+        "$80",
+        "$86",
+        "$88"
       ],
       "removed": [
-        "$10",
-        "$35",
+        "$30",
         "$36",
-        "$46",
-        "$58"
+        "$73",
+        "$76",
+        "$78",
+        "$81",
+        "$87",
+        "$89",
+        "$90"
       ],
-      "detectedAt": "2026-12-07T22:51:43.813Z"
+      "detectedAt": "2026-12-08T22:51:31.268Z"
     },
     {
       "id": "runway",
       "name": "Runway",
       "url": "https://runwayml.com/pricing",
       "added": [
-        "$38",
-        "$40",
-        "$42",
-        "$43",
-        "$44",
-        "$46",
-        "$51",
-        "$53",
-        "$71"
-      ],
-      "removed": [
-        "$49",
-        "$54",
+        "$14",
+        "$58",
         "$60",
         "$61",
         "$62",
@@ -48,24 +57,33 @@
         "$66",
         "$67",
         "$68",
-        "$72"
+        "$70",
+        "$74"
       ],
-      "detectedAt": "2026-12-07T22:52:00.072Z"
+      "removed": [
+        "$41",
+        "$42",
+        "$44",
+        "$46",
+        "$51",
+        "$53",
+        "$71"
+      ],
+      "detectedAt": "2026-12-08T22:52:19.443Z"
     },
     {
       "id": "windsurf",
       "name": "Windsurf（現Devin Desktop）",
       "url": "https://windsurf.com/pricing",
       "added": [
-        "$29",
+        "$61",
+        "$63"
+      ],
+      "removed": [
         "$60",
         "$62"
       ],
-      "removed": [
-        "$50",
-        "$59"
-      ],
-      "detectedAt": "2026-12-07T22:52:01.952Z"
+      "detectedAt": "2026-12-08T22:52:21.205Z"
     }
   ]
 }

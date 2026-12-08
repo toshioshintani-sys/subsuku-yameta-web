@@ -71,11 +71,11 @@
       "note": "",
       "fetch": {
         "status": "ok",
-        "ms": 2764,
-        "moneyLines": 6,
-        "checkedAt": "2026-09-29",
+        "ms": 2854,
+        "moneyLines": 4,
+        "checkedAt": "2026-12-09",
         "fails": 0,
-        "lastOkAt": "2026-09-29"
+        "lastOkAt": "2026-12-09"
       }
     },
     {
