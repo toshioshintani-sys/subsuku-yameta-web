@@ -38,11 +38,11 @@
       "note": "2026-07-07: 素のfetchは503(bot対策)だったためheadless(Puppeteer)化",
       "fetch": {
         "status": "ok-suspect",
-        "ms": 7385,
+        "ms": 4575,
         "moneyLines": 5,
-        "checkedAt": "2026-10-17",
+        "checkedAt": "2026-12-10",
         "fails": 0,
-        "lastOkAt": "2026-10-17",
+        "lastOkAt": "2026-12-10",
         "suspects": [
           "ちょうど半額の組がある（300 と 600）＝割引価格と通常価格の並記の疑い"
         ]
