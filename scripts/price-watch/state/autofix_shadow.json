@@ -117,5 +117,26 @@
     "proposal": "公式の別ページ（登録画面・料金詳細ページ等）でプレミアムに月額オプションが現存するか、年額12,500円が正しい現行価格かを人が確認したうえで、services.jsのdisney-plus PRICING/PLANS（1058行目付近, 1729-1736行目）を修正する。PR起票して人間レビューへ。",
     "resolvedAt": "2026-09-22",
     "resolution": "誤検知と確認して解決。disneyplus.com/ja-jp/explore/how-to-join （完全な料金表）で「スタンダード月額1,250/年額12,500・プレミアム月額1,670/年額16,700（Apple経由のみ年額16,800）」を確認し、services.jsの現行値と完全一致。前任が引っかかった what-is-disneyplus の簡易比較表は、プランごとに片方の期間（Standardは月額のみ・Premiumは年額のみ）しか見せないマーケティング表現で、課金体系が変わったわけではなかった。services.js変更なし。"
+  },
+  {
+    "date": "2026-12-12",
+    "serviceId": "dmm-premium",
+    "item": "月額プランの将来改定（550→660円・2027-02-01）",
+    "ours": {
+      "monthly": 550
+    },
+    "official": {
+      "currentMonthly": 550,
+      "futureMonthly": 660,
+      "futureEffective": "2027-02-01",
+      "inAppFutureMonthly": 760,
+      "inAppCurrentMonthly": 650
+    },
+    "autoApplicable": false,
+    "reason": "公式の改定告知（2027年2月1日0時施行・月額660円税込）を確認したが、本日(2026-12-12)時点ではまだ改定前で現行は550円。今 services.js を660円に書き換えると未請求の未来価格を今の価格として誤報することになり、誤報ゼロ原則に反する。",
+    "evidence": "ページ本文（price:fetch --full・2026-12-12取得）：「2027年2月1日（月）0時より DMMプレミアムでは料金を月額 660円（税込）へ改定いたします。※Apple アプリ内課金、Google Play アプリ内課金、Amazon アプリ内課金の新規登録料金は月額760円（税込）となります。」「DMMプレミアムの月額料金は、550円（税込）です。※Apple アプリ内課金、Google Play アプリ内課金からの登録は月額650円（税込）となります。」",
+    "checkedUrl": "https://tv.dmm.com/",
+    "proposal": "今は据え置き。2027-02-01の施行日以降に公式で660円（アプリ内課金は760円）を確認でき次第、通常の価格監視フロー（本物判定→PRICING/PLANS/EXTENDED_CONTENT更新・PRICE_HISTORY追記・price:check・build）で反映する。予告を先にサイトへ載せるかは人の判断。",
+    "reportedAt": "2026-12-12"
   }
 ]
