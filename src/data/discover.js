@@ -262,17 +262,8 @@ export const DISCOVER_GENRES = [
       '英会話・プログラミング・資格試験・ヨガ・絵画など、自宅で気軽に始められる学び系サブスクが急増している。通学の往復時間が不要・録画見直し可能・複数ジャンルを横断学習できる、というのが大きな魅力。',
     targets: ['通勤時間を活用したい', '体系的な学びをしたい', '気軽に始めたい'],
     notFor: ['対面で励まし合いたい', '自己管理が苦手', '完全に手取り足取り教わりたい'],
-    priceRange: '980〜10,000円/月',
+    priceRange: '980〜2,500円/月',
     services: [
-      {
-        name: 'デジハリ・オンラインスクール',
-        domain: 'online.dhw.co.jp',
-        monthly: 10000,
-        usp: 'Web・CG・映像・プログラミング。卒業後の転職実績豊富な老舗オンラインスクール',
-        cancel: '受講期間内のコース変更不可。期間満了で自動終了',
-        officialUrl: 'https://online.dhw.co.jp/',
-        affiliateUrl: 'https://af.moshimo.com/af/c/click?a_id=5581467&p_id=3193&pc_id=7476&pl_id=41798',
-      },
       {
         name: 'デジタネ（旧D-SCHOOL）',
         domain: 'digitane.jp',

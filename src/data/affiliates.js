@@ -65,9 +65,9 @@ export const ASP_FULL_URLS = {
 // ============================================================
 export const MOSHIMO_LINKS = {
   // 提携完了4案件（2026-05-23 即時提携・サブスクやめた媒体）
+  // 'dehari-online'（デジハリ・オンラインスクール）は 2026-12-11 もしもで案件終了のため削除
   'toysub': 'https://af.moshimo.com/af/c/click?a_id=5581465&p_id=4587&pc_id=11989&pl_id=61358',
   'digitane': 'https://af.moshimo.com/af/c/click?a_id=5581466&p_id=4975&pc_id=13311&pl_id=65311',
-  'dehari-online': 'https://af.moshimo.com/af/c/click?a_id=5581467&p_id=3193&pc_id=7476&pl_id=41798',
   'sakepost': 'https://af.moshimo.com/af/c/click?a_id=5581468&p_id=5618&pc_id=15457&pl_id=72438',
 };
 
