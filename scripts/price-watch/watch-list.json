@@ -593,7 +593,15 @@
       "url": "https://support.dmm.com/premium/article/47489",
       "mode": "prices",
       "enabled": true,
-      "note": "2026-07-06調査: エージェントのWebFetchは本文空白でJS描画の可能性大。URLは特定できたので実挙動は本スクリプトで要確認"
+      "note": "2026-07-06調査: エージェントのWebFetchは本文空白でJS描画の可能性大。URLは特定できたので実挙動は本スクリプトで要確認",
+      "fetch": {
+        "status": "ok",
+        "ms": 6598,
+        "moneyLines": 4,
+        "checkedAt": "2026-12-12",
+        "fails": 0,
+        "lastOkAt": "2026-12-12"
+      }
     },
     {
       "id": "apple-one",
