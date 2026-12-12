@@ -1164,8 +1164,11 @@ export const ALTERNATIVES = {
     { id: 'chatgpt-plus', reason: '汎用性・周辺ツール（GPTs等）重視ならこちら' },
     { url: 'https://claude.ai/', name: 'Claude 無料版', reason: 'たまにしか使わないなら無料版で十分なケースも' },
   ],
+  // 2026-12-12 料金つきに更新（Bitwarden 公式 bitwarden.com/pricing で確認：
+  // 無料でも端末・パスワード数は無制限、Premium は年19.80ドル）。提携リンクは無し（申請が要る）。
   '1password': [
-    { url: 'https://bitwarden.com/', name: 'Bitwarden（無料プランあり）', reason: '個人利用なら無料で大半カバー' },
+    { url: 'https://bitwarden.com/', name: 'Bitwarden（無料プランあり）', reason: '無料でも端末数・パスワード数の制限なし。有料のPremium（2段階認証コードの管理など）は年19.80ドル。1Passwordからはデータの書き出しと読み込みで移す手間がある' },
+    { url: 'https://passwords.google/', name: 'Googleパスワードマネージャー（無料）', reason: 'Chrome・Androidに最初から入っている。Apple製品やChrome以外のブラウザ中心だと使いにくい' },
   ],
   figma: [
     { url: 'https://www.figma.com/', name: 'Figma 無料プラン', reason: '小規模・個人なら無料で十分なことも' },
@@ -1193,8 +1196,13 @@ export const ALTERNATIVES = {
   dmagazine: [
     { id: 'rakuten-magazine', reason: 'ラインナップが似ている楽天系' },
   ],
+  // 2026-12-12 料金つきの安い代わりを追加（楽天マガジン 公式 magazine.rakuten.co.jp：月額597円・
+  // 週刊東洋経済を収録／dマガジン 公式 docomo.ne.jp：月額580円・2,400誌以上）。
+  // 楽天マガジンは楽天URLなので getAffiliateUrl が楽天アフィリエイト形式に変換する（報酬対象かは未確認）。
   nikkei: [
     { url: 'https://www.nikkei.com/', name: '日経電子版 無料会員', reason: '月10本まで無料で読める' },
+    { url: 'https://magazine.rakuten.co.jp/', name: '楽天マガジン', serviceId: 'rakuten-magazine', reason: '月597円で週刊東洋経済などの雑誌が読み放題。日経の記事や日々の速報は読めないので、新聞の代わりにはならない' },
+    { id: 'dmagazine', reason: '月580円。ビジネス・経済のジャンルを含む2,400誌以上が読み放題。こちらも新聞の記事は読めない' },
   ],
   'nhk-plus': [
     { url: 'https://plus.nhk.jp/', name: 'NHKプラス（受信契約者は無料）', reason: '受信料を払っていれば無料で利用可能' },
