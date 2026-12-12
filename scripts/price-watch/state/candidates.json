@@ -1,45 +1,27 @@
 {
-  "generatedAt": "2026-12-11T22:56:15.507Z",
+  "generatedAt": "2026-12-12T22:55:33.567Z",
   "note": "検知候補。公開前に必ず公式ページで一次確認し、正しければ src/data/services.js の PRICE_HISTORY に人/Claudeが追記する（誤報ゼロ）。このファイルは自動公開されない。",
   "events": [
-    {
-      "id": "dmm-premium",
-      "name": "DMMプレミアム",
-      "url": "https://support.dmm.com/premium/article/47489",
-      "added": [
-        "660円",
-        "760円"
-      ],
-      "removed": [],
-      "detectedAt": "2026-12-11T22:54:57.834Z"
-    },
     {
       "id": "google-workspace",
       "name": "Google Workspace",
       "url": "https://workspace.google.com/intl/ja/pricing.html",
       "added": [
-        "￥560"
+        "￥1,250",
+        "￥400"
       ],
       "removed": [
-        "￥640"
+        "￥1,120",
+        "￥1,750",
+        "￥560"
       ],
-      "detectedAt": "2026-12-11T22:56:07.805Z"
+      "detectedAt": "2026-12-12T22:55:25.879Z"
     },
     {
       "id": "runway",
       "name": "Runway",
       "url": "https://runwayml.com/pricing",
       "added": [
-        "$41",
-        "$42",
-        "$45",
-        "$49",
-        "$50",
-        "$53",
-        "$55",
-        "$73"
-      ],
-      "removed": [
         "$56",
         "$61",
         "$62",
@@ -53,7 +35,17 @@
         "$70",
         "$74"
       ],
-      "detectedAt": "2026-12-11T22:56:09.674Z"
+      "removed": [
+        "$41",
+        "$42",
+        "$45",
+        "$49",
+        "$50",
+        "$53",
+        "$55",
+        "$73"
+      ],
+      "detectedAt": "2026-12-12T22:55:27.858Z"
     }
   ]
 }
