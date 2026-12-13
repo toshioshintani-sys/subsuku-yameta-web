@@ -79,7 +79,7 @@ export const DISCOVER_GENRES = [
         usp: '月858円〜（送料込）の最安級・全プランポスト投函。ロスフラワー活用',
         cancel: '⚠️最低5回の継続が必要。5回目の出荷後にマイページから解約可（次回配送10日前まで）。スキップは半年に1回は注文が要る',
         officialUrl: 'https://tasuhana.com/Landing/Formlp/hana_lp.aspx',
-        affiliateUrl: 'https://px.a8.net/svt/ejp?a8mat=4B3XB5+37I782+4XOY+5YJRM',
+        // A8 の提携プログラムは 2026-10-31 に終了（A8 の「終了」一覧で確認）。追跡リンクは外し、公式URLのみ。
       },
     ],
     cancelGuide:

@@ -2981,3 +2981,14 @@ scripts/ops/lib.mjs `ensureMain(job)` / `movedToCloudRemote(job)`：origin/main 
 - 俊雄さんが示した公式ページ vimeo.com/upgrade-plan で日本円の表示を確認でき、旧 Starter/Standard/Advanced と1対1で対応（金額は 1,200→1,000／3,625→3,500／6,346→6,100）。Studio（年払い月換算32,500円）が新たに加わっていた。services.js（PRICING・PLANS・PRICE_HISTORY）を PR #120 で更新して本番に出した。
 - 検知の書き換えルール（watch-list.json の vimeo-pro）を現行URL `vimeo.com/api/v3/subscription_plans` に直した。次回の巡回は検知の基準が入れ替わるため、円の数字が大きく動く検知が1回出る見込み（偽陽性として扱ってよい。掲載と一致していれば）。
 - 訂正（2026-11-22）：上の「Studio が加わっていた」は、料金APIの返り値にあっただけで、公式ページの料金表示には載っていなかった（今朝の棚卸しで判明）。確認できていないプランは載せない原則に従い、Studio を掲載から外した（PR #121）。掲載は Creator 1,000円／Core 3,500円／Professional 6,100円（年払い月換算）。
+
+## 2026-12-14 ★★★★☆ 表示ゼロ＝未登録ではなかった：登録されたあと外れ、再リクエストでは戻らない
+
+### 発見
+netflix・spotify・u-next・icloud-plus など9ページの「表示ゼロ」は、新しいページが一度も載っていないのではなく、**6月下旬〜7月に検索結果に出たあと、8月以降に外れていた**（Search Console のページ別・日別データ。2025-08-14〜の16か月範囲）。PC の Chrome での URL 検査では「未登録」で、前回のクロールが 6/21 のまま。11/19 に登録をリクエストした4ページも再クロールされていない。技術面（応答・canonical・noindex・本文量・Googlebot への表示）には、表示のあるページとの差がなかった。
+
+### なぜ重要か
+「未登録→登録リクエスト」を繰り返しても戻らない。Google が読んだうえで「登録する価値が低い」と判断している（クロール済み・インデックス未登録）可能性が高く、直す対象はページの価値。大手サービスの解約は公式と大手サイトが強く、既存の汎用的な内容だけでは載せてもらえない。登録の可否は URL 検査（PC の Chrome）でしか分からないが、「いつ外れたか」は Search Console のページ別・日別の表示データで、サーバー側（Supermetrics）から調べられる。
+
+### 永続化
+docs/GSC_INDEXING_QUEUE.md の 2026-12-14 の項。内容の更新日をサイトマップの lastmod に載せる仕組み（`EXTENDED_CONTENT[id].updated`・vite-plugin-sitemap.js・ServicePage の dateModified）。上位8ページ（検索の多い順）に公式の一次情報で確認したFAQを追加（12/14・docs/SEO_CTR_IMPROVEMENT_2026-11-28.md 末尾）。

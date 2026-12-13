@@ -78,7 +78,8 @@ export default function ServicePage() {
 
     // 価格変更履歴の最新確認日（あれば dateModified に＝鮮度シグナル）
     const ph = PRICE_HISTORY[service.id];
-    const latestPriceDate = ph?.length ? [...ph].map((h) => h.date).sort().slice(-1)[0] : null;
+    // 価格変更履歴の最新日と、本文を実際に更新した日（EXTENDED_CONTENT[id].updated）の新しいほう
+    const latestPriceDate = [ph?.length ? [...ph].map((h) => h.date).sort().slice(-1)[0] : null, extended?.updated].filter(Boolean).sort().slice(-1)[0] || null;
 
     // HowTo
     if (service.steps?.length) {

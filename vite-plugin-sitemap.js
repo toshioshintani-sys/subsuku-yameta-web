@@ -1,6 +1,6 @@
 import { writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { SERVICES, CATEGORIES, PRICE_HISTORY } from './src/data/services.js';
+import { SERVICES, CATEGORIES, PRICE_HISTORY, EXTENDED_CONTENT } from './src/data/services.js';
 import { POSTS } from './src/data/posts.js';
 import { DISCOVER_GENRES } from './src/data/discover.js';
 import { HITOKOTO } from './src/data/hitokoto.js';
@@ -49,7 +49,11 @@ function latestPriceDate(serviceId) {
 
 function lastmodFor(path) {
   let m;
-  if ((m = path.match(/^\/service\/([^/]+)$/))) return latestPriceDate(m[1]);
+  // サービスページ：価格変更履歴の最新日と、本文（FAQ・手順）を実際に更新した日（EXTENDED_CONTENT[id].updated）の新しいほう
+  if ((m = path.match(/^\/service\/([^/]+)$/))) {
+    const d = [latestPriceDate(m[1]), EXTENDED_CONTENT[m[1]]?.updated].filter(Boolean).sort();
+    return d.length ? d[d.length - 1] : null;
+  }
   if (path === '/compare' || path === '/price-watch') return latestPriceDate(null);
   // トップは「最近の価格変更」を載せている＝価格変更履歴の最新日で内容が変わる。
   // カテゴリは、そのカテゴリのサービスの価格変更履歴の最新日（価格が載っているため）。根拠のあるものだけに付ける。
