@@ -176,7 +176,11 @@ if (unjudged.length) add('高', '未判定の検知が main に残っている',
 if (DAYS >= 7) {
   const sh = readRepo('scripts/price-watch/state/autofix_shadow.json', null);
   const list = Array.isArray(sh) ? sh : (sh && Array.isArray(sh.entries) ? sh.entries : []);
-  const open = list.filter((x) => x && !x.resolvedAt);
+  const todayJst = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+  // 施行日が未来の改定予告（official.futureEffective > 今日）は、施行日まで解決できないので「予告待ち」として別に数える
+  const waiting = list.filter((x) => x && !x.resolvedAt && x.official && x.official.futureEffective && x.official.futureEffective > todayJst);
+  const open = list.filter((x) => x && !x.resolvedAt && !waiting.includes(x));
+  if (waiting.length) facts.push(`autofix_shadow の予告待ち（施行日まで据え置き）: ${waiting.map((x) => `${x.serviceId}（${x.official.futureEffective}）`).join(' / ')}`);
   facts.push(`autofix_shadow の未解決: ${open.length}件`);
   if (open.length) add('中', 'autofix_shadow に未解決', open.slice(0, 5).map((x) => x.id || x.serviceId || JSON.stringify(x).slice(0, 60)).join(' / '));
 }
