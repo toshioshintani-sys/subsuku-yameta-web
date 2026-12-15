@@ -414,12 +414,15 @@
       ],
       "note": "2026-07-07: 素のfetchは403でbot拒否され続けていたためheadless(Puppeteer・実ブラウザUA)化。￥修正で実価格6件(無料/Go/Plus/Pro/Business月額/Business年額)を検出。$100はscript内の分析用イベント名(\"ChatGPT Pricing > Consumer > Pro $100\")でノイズと確認・excludeTokensで除外。stripScriptStyleは使わない(Business料金￥3,050/￥3,850がscript内にありまとめて消えるため)。既知の不安定性: Business料金2件(￥3,050/￥3,850)は非同期読み込みらしく4回中2回しか出現しない(3回連続実測で確認)。sig=4/6を往復するのは既知の揺れでpriceの実変更ではない・検知候補に出ても一次確認で無視してよい",
       "fetch": {
-        "status": "no-money",
-        "ms": 38625,
-        "moneyLines": 0,
-        "checkedAt": "2026-11-04",
+        "status": "ok-suspect",
+        "ms": 37646,
+        "moneyLines": 7,
+        "checkedAt": "2026-12-16",
         "fails": 0,
-        "lastOkAt": "2026-11-02"
+        "lastOkAt": "2026-12-16",
+        "suspects": [
+          "円が1つも無くドルだけ（海外向けページ／API料金ページを見ている疑い）"
+        ]
       },
       "cloud": {
         "geo": {
@@ -528,15 +531,12 @@
       "enabled": true,
       "note": "2026-07-06修正: 旧URL(magazine.dmkt-sp.jp)は現在このURLへ301リダイレクトのみ。リダイレクト先でエージェントのWebFetchが「月額580円」をテキスト確認済み",
       "fetch": {
-        "status": "ok-suspect",
-        "ms": 16135,
-        "moneyLines": 7,
-        "checkedAt": "2026-10-07",
-        "fails": 0,
-        "lastOkAt": "2026-10-07",
-        "suspects": [
-          "ちょうど半額の組がある（100 と 200）＝割引価格と通常価格の並記の疑い"
-        ]
+        "status": "short-body",
+        "ms": 10238,
+        "moneyLines": 0,
+        "checkedAt": "2026-12-16",
+        "fails": 1,
+        "lastOkAt": "2026-10-07"
       }
     },
     {
