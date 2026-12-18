@@ -16921,5 +16921,178 @@
     "checkedUrl": "https://runwayml.com/pricing",
     "judgedAt": "2026-12-17T23:00:05.917Z",
     "evidence": "Runway：米ドル数値のみの増減（既知の常連ノイズ）。掲載の日本円価格に関わる変化なし。"
+  },
+  {
+    "date": "2026-12-19",
+    "serviceId": "microsoft-365",
+    "name": "Microsoft 365",
+    "added": [
+      28.8,
+      1.91,
+      19.17,
+      2.13,
+      2.88,
+      21.3,
+      3.2,
+      32
+    ],
+    "removed": [],
+    "ours": [
+      2130,
+      21300,
+      2740,
+      27400,
+      3200,
+      32000
+    ],
+    "signals": [
+      {
+        "name": "桁が不自然な値（1.91, 19.17, 2.13）",
+        "kind": "偽陽性より"
+      },
+      {
+        "name": "消失ゼロで追加だけ＝監視URL/描画方法を変えた直後の可能性",
+        "kind": "偽陽性より"
+      }
+    ],
+    "verdict": "偽陽性",
+    "checkedUrl": "https://www.microsoft.com/ja-jp/microsoft-365/buy/compare-all-microsoft-365-products",
+    "judgedAt": "2026-12-18T23:00:13.252Z",
+    "evidence": "公式（日本語ページ・npm run price:fetch --full）で確認。通常の月額 ¥2,130（掲載2,130円と一致）のまま。新出の ¥1,910（初月）・¥19,170（Personal初年度）・¥2,880（Premium初月）・¥28,800（初年度）は10%オフの期間限定キャンペーン価格で、通常価格の改定ではない。"
+  },
+  {
+    "date": "2026-12-19",
+    "serviceId": "linkedin-premium",
+    "name": "LinkedIn Premium",
+    "added": [
+      113.97,
+      125.97,
+      89.97
+    ],
+    "removed": [],
+    "ours": [
+      4400
+    ],
+    "signals": [
+      {
+        "name": "消失ゼロで追加だけ＝監視URL/描画方法を変えた直後の可能性",
+        "kind": "偽陽性より"
+      }
+    ],
+    "verdict": "偽陽性",
+    "checkedUrl": "https://www.linkedin.com/premium/products/",
+    "judgedAt": "2026-12-18T23:00:13.252Z",
+    "evidence": "LinkedIn Premium：米ドル表記（$89.97〜$125.97）のみの出現。日本円はクラウドから取れない既知の項目（棚卸しALL_MISS・既知11件）で、掲載価格に関わる変化の根拠なし。"
+  },
+  {
+    "date": "2026-12-19",
+    "serviceId": "cursor",
+    "name": "Cursor",
+    "added": [
+      24,
+      25,
+      32,
+      81
+    ],
+    "removed": [
+      10,
+      35,
+      36,
+      44,
+      58
+    ],
+    "ours": [
+      4860,
+      1296,
+      16199,
+      32398
+    ],
+    "signals": [
+      {
+        "name": "同じ値（24, 25, 32）で過去10回、公式確認のうえ偽陽性と判定済み",
+        "kind": "偽陽性より"
+      },
+      {
+        "name": "変化した金額が多すぎる（9件）＝別商品の混在",
+        "kind": "偽陽性より"
+      }
+    ],
+    "verdict": "偽陽性",
+    "checkedUrl": "https://cursor.com/pricing",
+    "judgedAt": "2026-12-18T23:00:13.252Z",
+    "evidence": "Cursor：米ドル数値のみの増減（既知の常連ノイズ）。掲載の日本円価格に関わる変化なし。"
+  },
+  {
+    "date": "2026-12-19",
+    "serviceId": "google-workspace",
+    "name": "Google Workspace",
+    "added": [
+      1120,
+      1750,
+      640
+    ],
+    "removed": [
+      1250,
+      400
+    ],
+    "ours": [
+      800,
+      1600,
+      2500
+    ],
+    "signals": [
+      {
+        "name": "同じ値（1120, 1750, 640）で過去97回、公式確認のうえ偽陽性と判定済み",
+        "kind": "偽陽性より"
+      }
+    ],
+    "verdict": "偽陽性",
+    "checkedUrl": "https://workspace.google.com/intl/ja/pricing",
+    "judgedAt": "2026-12-18T23:00:13.252Z",
+    "evidence": "Google Workspace：既知の¥640/¥1,120/¥1,250/¥1,750等の入れ替わり（常連ノイズ）。掲載価格に変化なし。"
+  },
+  {
+    "date": "2026-12-19",
+    "serviceId": "runway",
+    "name": "Runway",
+    "added": [
+      42,
+      58,
+      60,
+      61,
+      62,
+      64,
+      66
+    ],
+    "removed": [
+      39,
+      40,
+      41,
+      43,
+      47,
+      55
+    ],
+    "ours": [
+      2430,
+      23327,
+      5670,
+      54429,
+      15389,
+      147735
+    ],
+    "signals": [
+      {
+        "name": "同じ値（42, 58, 60）で過去32回、公式確認のうえ偽陽性と判定済み",
+        "kind": "偽陽性より"
+      },
+      {
+        "name": "変化した金額が多すぎる（13件）＝別商品の混在",
+        "kind": "偽陽性より"
+      }
+    ],
+    "verdict": "偽陽性",
+    "checkedUrl": "https://runwayml.com/pricing",
+    "judgedAt": "2026-12-18T23:00:13.252Z",
+    "evidence": "Runway：米ドル数値のみの増減（既知の常連ノイズ）。掲載の日本円価格に関わる変化なし。"
   }
 ]
