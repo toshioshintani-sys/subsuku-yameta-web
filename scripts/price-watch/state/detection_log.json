@@ -17319,5 +17319,82 @@
     "judgedAt": "2026-12-21T23:00:19.301Z",
     "checkedUrl": "https://runwayml.com/pricing",
     "evidence": "Runway：米ドル数値のみの増減（既知の常連ノイズ）。掲載の日本円価格に関わる変化なし。"
+  },
+  {
+    "date": "2026-12-23",
+    "serviceId": "runway",
+    "name": "Runway",
+    "added": [
+      40,
+      42,
+      43,
+      46,
+      51,
+      56,
+      59,
+      69
+    ],
+    "removed": [
+      52,
+      60,
+      62,
+      63,
+      64,
+      65,
+      66,
+      68,
+      71
+    ],
+    "ours": [
+      2430,
+      23327,
+      5670,
+      54429,
+      15389,
+      147735
+    ],
+    "signals": [
+      {
+        "name": "同じ値（40, 42, 43）で過去37回、公式確認のうえ偽陽性と判定済み",
+        "kind": "偽陽性より"
+      },
+      {
+        "name": "変化した金額が多すぎる（17件）＝別商品の混在",
+        "kind": "偽陽性より"
+      }
+    ],
+    "verdict": "偽陽性",
+    "judgedAt": "2026-12-22T23:01:46.566Z",
+    "checkedUrl": "https://runwayml.com/pricing",
+    "evidence": "Runway：米ドル数値のみの増減（既知の常連ノイズ）。掲載の日本円価格に関わる変化なし。"
+  },
+  {
+    "date": "2026-12-23",
+    "serviceId": "windsurf",
+    "name": "Windsurf（現Devin Desktop）",
+    "added": [
+      27,
+      62,
+      64
+    ],
+    "removed": [
+      29,
+      60
+    ],
+    "ours": [
+      3240,
+      32398,
+      12959
+    ],
+    "signals": [
+      {
+        "name": "同じ値（27, 62, 29）で過去8回、公式確認のうえ偽陽性と判定済み",
+        "kind": "偽陽性より"
+      }
+    ],
+    "verdict": "偽陽性",
+    "judgedAt": "2026-12-22T23:01:46.566Z",
+    "checkedUrl": "https://windsurf.com/pricing",
+    "evidence": "Windsurf（現Devin Desktop）：米ドル数値のみの増減（既知の常連ノイズ）。掲載の日本円価格に関わる変化なし。"
   }
 ]
