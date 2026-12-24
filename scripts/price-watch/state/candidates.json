@@ -1,99 +1,62 @@
 {
-  "generatedAt": "2026-12-23T22:56:48.882Z",
+  "generatedAt": "2026-12-24T22:56:51.561Z",
   "note": "検知候補。公開前に必ず公式ページで一次確認し、正しければ src/data/services.js の PRICE_HISTORY に人/Claudeが追記する（誤報ゼロ）。このファイルは自動公開されない。",
   "events": [
+    {
+      "id": "chatgpt-plus",
+      "name": "ChatGPT Plus",
+      "url": "https://openai.com/ja-JP/chatgpt/pricing/",
+      "added": [],
+      "removed": [
+        "$0",
+        "$125",
+        "$20",
+        "$200",
+        "$25",
+        "$500",
+        "$8"
+      ],
+      "detectedAt": "2026-12-24T22:53:52.419Z"
+    },
     {
       "id": "audible",
       "name": "Audible",
       "url": "https://www.audible.co.jp/",
       "added": [
-        "¥0"
+        "99円"
       ],
-      "removed": [
-        "500円",
-        "99円",
-        "¥1500"
-      ],
-      "detectedAt": "2026-12-23T22:54:37.827Z"
+      "removed": [],
+      "detectedAt": "2026-12-24T22:54:37.881Z"
     },
     {
       "id": "google-workspace",
       "name": "Google Workspace",
       "url": "https://workspace.google.com/intl/ja/pricing.html",
       "added": [
+        "￥1,360",
+        "￥2,125",
+        "￥680"
+      ],
+      "removed": [
+        "￥1,250",
         "￥1,280",
         "￥640"
       ],
-      "removed": [
-        "￥400"
-      ],
-      "detectedAt": "2026-12-23T22:56:41.293Z"
+      "detectedAt": "2026-12-24T22:56:45.198Z"
     },
     {
       "id": "runway",
       "name": "Runway",
       "url": "https://runwayml.com/pricing",
       "added": [
-        "$13",
-        "$16",
-        "$21",
-        "$23",
-        "$25",
-        "$29",
-        "$45",
-        "$47",
-        "$48",
-        "$49",
-        "$53",
-        "$64",
-        "$66",
-        "$70",
-        "$71",
-        "$72",
-        "$73",
-        "$74",
-        "$75",
-        "$77",
-        "$78",
-        "$79",
+        "$81",
+        "$85"
+      ],
+      "removed": [
         "$80",
         "$83"
       ],
-      "removed": [
-        "$14",
-        "$17",
-        "$22",
-        "$24",
-        "$30",
-        "$31",
-        "$32",
-        "$33",
-        "$34",
-        "$37",
-        "$38",
-        "$39",
-        "$54",
-        "$59",
-        "$61",
-        "$67",
-        "$69",
-        "$7"
-      ],
-      "detectedAt": "2026-12-23T22:56:43.277Z"
-    },
-    {
-      "id": "windsurf",
-      "name": "Windsurf（現Devin Desktop）",
-      "url": "https://windsurf.com/pricing",
-      "added": [
-        "$66",
-        "$71",
-        "$73"
-      ],
-      "removed": [
-        "$62"
-      ],
-      "detectedAt": "2026-12-23T22:56:45.063Z"
+      "detectedAt": "2026-12-24T22:56:47.099Z"
     }
   ]
 }
