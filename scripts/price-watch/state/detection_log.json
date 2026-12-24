@@ -17558,5 +17558,134 @@
     "judgedAt": "2026-12-23T23:01:52.512Z",
     "checkedUrl": "https://windsurf.com/pricing",
     "evidence": "Windsurf（現Devin Desktop）：米ドル数値のみの増減（既知の常連ノイズ）。掲載の日本円価格に関わる変化なし。"
+  },
+  {
+    "date": "2026-12-25",
+    "serviceId": "chatgpt-plus",
+    "name": "ChatGPT Plus",
+    "added": [],
+    "removed": [
+      0,
+      125,
+      20,
+      200,
+      25,
+      500,
+      8
+    ],
+    "ours": [
+      3000,
+      1400,
+      16800
+    ],
+    "signals": [
+      {
+        "name": "同じ値（0, 20）で過去26回、公式確認のうえ偽陽性と判定済み",
+        "kind": "偽陽性より"
+      },
+      {
+        "name": "「0円」の表示が消えた＝無料キャンペーンが終わった可能性",
+        "kind": "本物より"
+      },
+      {
+        "name": "追加ゼロで消失だけ＝価格改定なら新しい値も出るはず。表示の揺れかプラン廃止",
+        "kind": "偽陽性より"
+      }
+    ],
+    "verdict": "保留",
+    "judgedAt": "2026-12-24T23:01:43.754Z",
+    "checkedUrl": "https://openai.com/ja-JP/chatgpt/pricing/",
+    "evidence": "12/16 からの保留の継続。今朝は米ドル表記（$20/$200/$8/$25/$125/$500）も消え、ページから価格が全く読めない。クラウドから日本の価格を確認できず。値上げの根拠はなく、掲載（月3,000円）は据え置き。"
+  },
+  {
+    "date": "2026-12-25",
+    "serviceId": "audible",
+    "name": "Audible",
+    "added": [
+      99
+    ],
+    "removed": [],
+    "ours": [
+      1500
+    ],
+    "signals": [
+      {
+        "name": "同じ値（99）で過去4回、公式確認のうえ偽陽性と判定済み",
+        "kind": "偽陽性より"
+      },
+      {
+        "name": "消失ゼロで追加だけ＝監視URL/描画方法を変えた直後の可能性",
+        "kind": "偽陽性より"
+      }
+    ],
+    "verdict": "偽陽性",
+    "judgedAt": "2026-12-24T23:01:43.754Z",
+    "checkedUrl": "https://www.audible.co.jp/",
+    "evidence": "Audible：「99円」（キャンペーン表記）が再出現しただけ。同じ朝の棚卸し（reconcile）で掲載の月1,500円は一致。掲載価格に変化なし。"
+  },
+  {
+    "date": "2026-12-25",
+    "serviceId": "google-workspace",
+    "name": "Google Workspace",
+    "added": [
+      1360,
+      2125,
+      680
+    ],
+    "removed": [
+      1250,
+      1280,
+      640
+    ],
+    "ours": [
+      800,
+      1600,
+      2500
+    ],
+    "signals": [
+      {
+        "name": "同じ値（1360, 2125, 680）で過去84回、公式確認のうえ偽陽性と判定済み",
+        "kind": "偽陽性より"
+      },
+      {
+        "name": "ちょうど半額の組がある（680 と 1360）＝割引価格と通常価格の並記",
+        "kind": "偽陽性より"
+      }
+    ],
+    "verdict": "偽陽性",
+    "judgedAt": "2026-12-24T23:01:43.754Z",
+    "checkedUrl": "https://workspace.google.com/intl/ja/pricing",
+    "evidence": "Google Workspace：既知の価格表記の入れ替わり（¥640/¥680/¥1,250/¥1,360 等の常連）。12/20 に price:fetch --full で掲載の月800円を確認済み。掲載価格に変化なし。"
+  },
+  {
+    "date": "2026-12-25",
+    "serviceId": "runway",
+    "name": "Runway",
+    "added": [
+      81,
+      85
+    ],
+    "removed": [
+      80,
+      83
+    ],
+    "ours": [
+      2430,
+      23327,
+      5670,
+      54429,
+      15389,
+      147735
+    ],
+    "signals": [
+      {
+        "name": "同じ値（80, 83）で過去1回、公式確認のうえ偽陽性と判定済み",
+        "kind": "偽陽性より"
+      }
+    ],
+    "verdict": "偽陽性",
+    "judgedAt": "2026-12-24T23:01:43.754Z",
+    "checkedUrl": "https://runwayml.com/pricing",
+    "evidence": "Runway：米ドル数値のみの増減（既知の常連ノイズ）。掲載の日本円価格に関わる変化なし。"
   }
 ]
