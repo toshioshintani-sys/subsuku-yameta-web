@@ -1,13 +1,22 @@
 {
-  "generatedAt": "2026-12-24T22:56:51.561Z",
+  "generatedAt": "2026-12-25T22:56:49.413Z",
   "note": "検知候補。公開前に必ず公式ページで一次確認し、正しければ src/data/services.js の PRICE_HISTORY に人/Claudeが追記する（誤報ゼロ）。このファイルは自動公開されない。",
   "events": [
+    {
+      "id": "hulu",
+      "name": "Hulu",
+      "url": "https://www.hulu.jp/",
+      "added": [
+        "440円"
+      ],
+      "removed": [],
+      "detectedAt": "2026-12-25T22:51:38.461Z"
+    },
     {
       "id": "chatgpt-plus",
       "name": "ChatGPT Plus",
       "url": "https://openai.com/ja-JP/chatgpt/pricing/",
-      "added": [],
-      "removed": [
+      "added": [
         "$0",
         "$125",
         "$20",
@@ -16,47 +25,44 @@
         "$500",
         "$8"
       ],
-      "detectedAt": "2026-12-24T22:53:52.419Z"
-    },
-    {
-      "id": "audible",
-      "name": "Audible",
-      "url": "https://www.audible.co.jp/",
-      "added": [
-        "99円"
-      ],
       "removed": [],
-      "detectedAt": "2026-12-24T22:54:37.881Z"
+      "detectedAt": "2026-12-25T22:53:49.016Z"
     },
     {
       "id": "google-workspace",
       "name": "Google Workspace",
       "url": "https://workspace.google.com/intl/ja/pricing.html",
       "added": [
+        "￥1,250",
+        "￥400"
+      ],
+      "removed": [
         "￥1,360",
         "￥2,125",
         "￥680"
       ],
-      "removed": [
-        "￥1,250",
-        "￥1,280",
-        "￥640"
-      ],
-      "detectedAt": "2026-12-24T22:56:45.198Z"
+      "detectedAt": "2026-12-25T22:56:41.318Z"
     },
     {
       "id": "runway",
       "name": "Runway",
       "url": "https://runwayml.com/pricing",
       "added": [
-        "$81",
-        "$85"
+        "$52",
+        "$54",
+        "$57",
+        "$65",
+        "$67"
       ],
       "removed": [
-        "$80",
-        "$83"
+        "$40",
+        "$51",
+        "$53",
+        "$56",
+        "$64",
+        "$66"
       ],
-      "detectedAt": "2026-12-24T22:56:47.099Z"
+      "detectedAt": "2026-12-25T22:56:43.311Z"
     }
   ]
 }
