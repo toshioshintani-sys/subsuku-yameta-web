@@ -1,68 +1,39 @@
 {
-  "generatedAt": "2026-12-25T22:56:49.413Z",
+  "generatedAt": "2026-12-26T22:56:51.661Z",
   "note": "検知候補。公開前に必ず公式ページで一次確認し、正しければ src/data/services.js の PRICE_HISTORY に人/Claudeが追記する（誤報ゼロ）。このファイルは自動公開されない。",
   "events": [
-    {
-      "id": "hulu",
-      "name": "Hulu",
-      "url": "https://www.hulu.jp/",
-      "added": [
-        "440円"
-      ],
-      "removed": [],
-      "detectedAt": "2026-12-25T22:51:38.461Z"
-    },
-    {
-      "id": "chatgpt-plus",
-      "name": "ChatGPT Plus",
-      "url": "https://openai.com/ja-JP/chatgpt/pricing/",
-      "added": [
-        "$0",
-        "$125",
-        "$20",
-        "$200",
-        "$25",
-        "$500",
-        "$8"
-      ],
-      "removed": [],
-      "detectedAt": "2026-12-25T22:53:49.016Z"
-    },
-    {
-      "id": "google-workspace",
-      "name": "Google Workspace",
-      "url": "https://workspace.google.com/intl/ja/pricing.html",
-      "added": [
-        "￥1,250",
-        "￥400"
-      ],
-      "removed": [
-        "￥1,360",
-        "￥2,125",
-        "￥680"
-      ],
-      "detectedAt": "2026-12-25T22:56:41.318Z"
-    },
     {
       "id": "runway",
       "name": "Runway",
       "url": "https://runwayml.com/pricing",
       "added": [
-        "$52",
-        "$54",
-        "$57",
-        "$65",
-        "$67"
-      ],
-      "removed": [
         "$40",
+        "$50",
         "$51",
         "$53",
+        "$55",
         "$56",
-        "$64",
-        "$66"
+        "$59",
+        "$61",
+        "$62",
+        "$63",
+        "$68",
+        "$83"
       ],
-      "detectedAt": "2026-12-25T22:56:43.311Z"
+      "removed": [
+        "$67",
+        "$70",
+        "$71",
+        "$72",
+        "$73",
+        "$74",
+        "$77",
+        "$78",
+        "$79",
+        "$81",
+        "$85"
+      ],
+      "detectedAt": "2026-12-26T22:56:46.034Z"
     }
   ]
 }
