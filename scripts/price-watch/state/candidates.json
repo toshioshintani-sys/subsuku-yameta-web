@@ -1,13 +1,22 @@
 {
-  "generatedAt": "2026-12-28T22:56:59.578Z",
+  "generatedAt": "2026-12-29T22:56:20.794Z",
   "note": "検知候補。公開前に必ず公式ページで一次確認し、正しければ src/data/services.js の PRICE_HISTORY に人/Claudeが追記する（誤報ゼロ）。このファイルは自動公開されない。",
   "events": [
+    {
+      "id": "hulu",
+      "name": "Hulu",
+      "url": "https://www.hulu.jp/",
+      "added": [],
+      "removed": [
+        "440円"
+      ],
+      "detectedAt": "2026-12-29T22:51:51.677Z"
+    },
     {
       "id": "chatgpt-plus",
       "name": "ChatGPT Plus",
       "url": "https://openai.com/ja-JP/chatgpt/pricing/",
-      "added": [],
-      "removed": [
+      "added": [
         "$0",
         "$125",
         "$20",
@@ -16,61 +25,32 @@
         "$500",
         "$8"
       ],
-      "detectedAt": "2026-12-28T22:53:59.926Z"
+      "removed": [],
+      "detectedAt": "2026-12-29T22:54:02.953Z"
     },
     {
       "id": "deepl-pro",
       "name": "DeepL Pro",
       "url": "https://www.deepl.com/ja/pro",
       "added": [
-        "$25",
-        "$28",
-        "$38",
-        "$70",
-        "$76",
-        "$78",
-        "$81",
-        "$87",
-        "$91",
-        "$93"
+        "$26",
+        "$29"
       ],
       "removed": [
-        "$24",
-        "$27",
-        "$29",
-        "$34",
-        "$40",
-        "$41",
-        "$73",
-        "$75",
-        "$77",
-        "$79",
-        "$84",
-        "$86",
-        "$90"
+        "$25",
+        "$28"
       ],
-      "detectedAt": "2026-12-28T22:55:27.302Z"
+      "detectedAt": "2026-12-29T22:55:30.643Z"
     },
     {
-      "id": "runway",
-      "name": "Runway",
-      "url": "https://runwayml.com/pricing",
+      "id": "cursor",
+      "name": "Cursor",
+      "url": "https://cursor.com/pricing",
       "added": [
-        "$52",
-        "$54",
-        "$57",
-        "$65",
-        "$67"
+        "$289"
       ],
-      "removed": [
-        "$40",
-        "$51",
-        "$53",
-        "$56",
-        "$64",
-        "$66"
-      ],
-      "detectedAt": "2026-12-28T22:56:54.270Z"
+      "removed": [],
+      "detectedAt": "2026-12-29T22:55:59.220Z"
     }
   ]
 }
