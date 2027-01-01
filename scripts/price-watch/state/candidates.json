@@ -1,13 +1,12 @@
 {
-  "generatedAt": "2026-12-31T22:56:23.275Z",
+  "generatedAt": "2027-01-01T22:56:09.245Z",
   "note": "検知候補。公開前に必ず公式ページで一次確認し、正しければ src/data/services.js の PRICE_HISTORY に人/Claudeが追記する（誤報ゼロ）。このファイルは自動公開されない。",
   "events": [
     {
       "id": "chatgpt-plus",
       "name": "ChatGPT Plus",
       "url": "https://openai.com/ja-JP/chatgpt/pricing/",
-      "added": [],
-      "removed": [
+      "added": [
         "$0",
         "$125",
         "$20",
@@ -16,7 +15,30 @@
         "$500",
         "$8"
       ],
-      "detectedAt": "2026-12-31T22:54:09.611Z"
+      "removed": [],
+      "detectedAt": "2027-01-01T22:53:54.257Z"
+    },
+    {
+      "id": "1password",
+      "name": "1Password",
+      "url": "https://1password.com/pricing/password-manager",
+      "added": [],
+      "removed": [
+        "$10.44",
+        "$10.99",
+        "$12.99",
+        "$2.49",
+        "$24.95",
+        "$29.95",
+        "$3.49",
+        "$3.56",
+        "$34.95",
+        "$5.24",
+        "$7.91",
+        "$8.54",
+        "$9.67"
+      ],
+      "detectedAt": "2027-01-01T22:55:01.431Z"
     }
   ]
 }
