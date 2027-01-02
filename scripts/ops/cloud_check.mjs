@@ -148,11 +148,13 @@ try {
     // 区切りの日が土日なら、公表仲値の最新は直前の金曜日の相場日（2026-11-01 日曜は 10-30 が正しい・2026-11-01 の誤検知）。
     // 祝日で公表が無い日はここでは扱わない（為替の当番 fx.md が判断する）。
     const bd = new Date(`${boundary}T00:00:00Z`);
+    // 年末年始：公式は 12/31〜1/4 に公表しない（2026-12 に公式ページの注記で確認）。区切り 1/1 の期待する相場日は前年 12/30（土日なら直前の金曜）。
+    if (boundary.endsWith('-01-01')) bd.setUTCFullYear(bd.getUTCFullYear() - 1, 11, 30);
     const dow = bd.getUTCDay();
     if (dow === 0) bd.setUTCDate(bd.getUTCDate() - 2);
     else if (dow === 6) bd.setUTCDate(bd.getUTCDate() - 1);
     const expected = bd.toISOString().slice(0, 10);
-    facts.push(`為替: USD_JPY_AS_OF=${m[1]}（直近の区切り ${boundary}${expected !== boundary ? `・土日のため期待する相場日は ${expected}` : ''}）`);
+    facts.push(`為替: USD_JPY_AS_OF=${m[1]}（直近の区切り ${boundary}${expected !== boundary ? `・土日・年末年始のため期待する相場日は ${expected}` : ''}）`);
     const boundaryDayEarly = now.date === boundary && now.min < 11 * 60 + 30;
     if (m[1] < expected && !boundaryDayEarly) add('高', '為替が古い', `USD_JPY_AS_OF=${m[1]} が直近の区切り ${boundary}（期待する相場日 ${expected}）より前`);
   }
